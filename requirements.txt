@@ -1,0 +1,2 @@
+# Qt WebEngine 在 PySide6-Addons 里；6.9+ 拆包变化大，先钉已验证区间
+PySide6>=6.5,<6.9

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "puppy-browser"
-version = "1.1.0"
+version = "1.3.0"
 description = "小狗浏览器：干净无广告、拦截跟踪、多标签（Qt WebEngine）"
 requires-python = ">=3.10"
 dependencies = ["PySide6>=6.5,<6.9"]
